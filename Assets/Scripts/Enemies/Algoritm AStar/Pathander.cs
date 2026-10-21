@@ -34,7 +34,6 @@ public class Pathander : MonoBehaviour
         Node startNode = grid.GetNodeFromWorld(startworldpos);
         Node targetNode = grid.GetNodeFromWorld(targetworldpos);
 
-        Debug.Log($"Start: {startNode?.IsWalkable}, Target: {targetNode?.IsWalkable}");
 
         if (startNode == null || targetNode == null) return null;
 

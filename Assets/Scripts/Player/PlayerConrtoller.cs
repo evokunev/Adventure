@@ -8,7 +8,6 @@ public class PlayerConrtoller : MonoBehaviour
     public static PlayerConrtoller Instance { get; private set; }
     private Rigidbody2D _rb;
     private Vector2 _moveInput;
-    private float _minSpeed = 0.01f;
 
     private bool _isRunning = false;
     private Vector2 _lastDirection = Vector2.down;

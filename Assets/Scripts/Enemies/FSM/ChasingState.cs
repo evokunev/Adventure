@@ -13,10 +13,15 @@ public class ChasingState : EnemyState
     {
         if (!_enemy.IsPlayerInDetectionRange())
         {
-            _stateMachine.ChangeState(new IdleState(_enemy, _stateMachine));
+            _stateMachine.ChangeState(_enemy.idleState);
             return;
         }
-
+        if (_enemy.IsPlayerInAttackRange())
+        {
+            _enemy._rb.linearVelocity = Vector2.zero;
+            _stateMachine.ChangeState(_enemy.attackingState);
+            return;
+        }
         _enemy.MoveTowardsPlayer();
 
     }

@@ -2,29 +2,52 @@ using UnityEngine;
 
 public class AttackingState: EnemyState
 {
+    private Animator _animator;
     private float _attackCooldown = 1f;
+    private float _attackDuration = 0.3f;
     private float _lastAttackTime;
+    private int _attackDamage;
     public AttackingState(Enemy enemy, StateMachine stateMachine) : base(enemy, stateMachine) { }
+
+
     public override void Enter()
     {
-        //Debug.Log("Enemy is attacking");
-        _enemy._animator.SetTrigger("Hit");
-        _lastAttackTime = Time.time - _attackCooldown; 
+        _enemy._rb.linearVelocity = Vector2.zero;
+        _animator = _enemy._animator;
+        _lastAttackTime = Time.time - _attackCooldown;
+        _attackDamage = _enemy._enemyParam.Damage;
+
+        Attack(_attackDamage);
     }
     public override void Update()
     {
-        if (!_enemy.IsPlayerInAttackRange())
+        _enemy._rb.linearVelocity = Vector2.zero;
+        bool isAnimationPlaying = Time.time < _lastAttackTime + _attackDuration;
+        if (!isAnimationPlaying && !_enemy.IsPlayerInAttackRange())
         {
-            _stateMachine.ChangeState(new ChasingState(_enemy, _stateMachine));
+            _stateMachine.ChangeState(_enemy.chasingState);
             return;
         }
         if (Time.time >= _lastAttackTime + _attackCooldown)
         {
-            //_enemy.Attack();
-            _lastAttackTime = Time.time;
+            Attack(_attackDamage);
         }
     }
-    public override void FixedUpdate() { }
-    public override void Exit() { }
+    
+    private void Attack(int _attackDamage)
+    {
+        _lastAttackTime = Time.time;
+        _animator.SetTrigger("Hit");
+        _enemy.AttackPlayer(_attackDamage);
+    }
+
+    public override void FixedUpdate() 
+    {
+        _enemy._rb.linearVelocity = Vector2.zero;
+    }
+    public override void Exit() 
+    {
+        _animator.ResetTrigger("Hit");
+    }
 }
 

@@ -6,12 +6,13 @@ public class IdleState : EnemyState
     public override void Enter()
     {
         _enemy._animator.SetBool("IsRunning", false);
+        _enemy._rb.linearVelocity = Vector2.zero;
     }
     public override void Update()
     {
         if (_enemy.IsPlayerInDetectionRange())
         {
-            _stateMachine.ChangeState(new ChasingState(_enemy, _stateMachine));
+            _stateMachine.ChangeState(_enemy.chasingState);
             return;
         }
        //_enemy.SetAnimation("Idle");
