@@ -1,6 +1,7 @@
 using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using static UnityEditor.Experimental.GraphView.GraphView;
 
 public class PlayerAttack : MonoBehaviour
 {
@@ -9,6 +10,7 @@ public class PlayerAttack : MonoBehaviour
     private Enemy _enemy;
     private Animator _animator;
     private LayerMask _enemyLayer;
+    public Player player;
     private int _damage;
     void Start()
     {
@@ -32,6 +34,8 @@ public class PlayerAttack : MonoBehaviour
     }
     private void Attack(Collider2D[] hitEnemyes)
     {
+        if (player != null && player._isDead) return;
+        if (!enabled) return;
         foreach (var col in hitEnemyes)
         {
             var enemy = col.GetComponent<Enemy>();

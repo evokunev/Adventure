@@ -48,7 +48,7 @@ public class Enemy : MonoBehaviour
         attackingState = new AttackingState(this, _stateMachine);
 
         if (_pathfinder == null)
-            _pathfinder = FindFirstObjectByType<Pathander>();
+            _pathfinder = Object.FindFirstObjectByType<Pathander>();
         _stateMachine.Initialized(idleState);
         Debug.Log("Enemy FSM initialized with IdleState");
         _currentHealth = _enemyParam.currentHealth;
@@ -138,6 +138,12 @@ public class Enemy : MonoBehaviour
     }
     private void Die()
     {
+        LevelManager levelManager = Object.FindFirstObjectByType<LevelManager>(FindObjectsInactive.Exclude);
+        if (levelManager != null)
+        {
+            levelManager.RemoveEnemy(gameObject);
+        }
+
         Destroy(gameObject);
     }
 }

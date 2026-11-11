@@ -13,6 +13,7 @@ public class PathGrid : MonoBehaviour
     private BoundsInt bounds;
 
     public List<Node> pathgrid;
+    public bool isWalkable;
 
     private void Awake()
     {

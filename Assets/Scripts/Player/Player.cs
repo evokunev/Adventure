@@ -1,5 +1,7 @@
 using System;
+using System.Collections;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Player : MonoBehaviour
 {
@@ -20,11 +22,6 @@ public class Player : MonoBehaviour
         _playerParam.ResetHealth();
     }
 
-    void Update()
-    {
-        
-    }
-
     public void TakeDamage(int damage)
     {
         if (_isDead) return; 
@@ -40,8 +37,12 @@ public class Player : MonoBehaviour
     private void Die()
     {
         _isDead = true;
-        _animator.SetBool("Die", true);
-        Collider2D col = GetComponent<Collider2D>();
+        if (_animator != null)
+        {
+            _animator.ResetTrigger("Attack");
+            _animator.SetBool("Die", true);
+        }
+            Collider2D col = GetComponent<Collider2D>();
         if (col != null) col.enabled = false;
 
         // 3. Отключаем физику движения персонажа
@@ -51,5 +52,15 @@ public class Player : MonoBehaviour
         // 4. Отключаем скрипт управления игроком (чтобы нельзя было двигаться мертвым)
         PlayerConrtoller controller = GetComponent<PlayerConrtoller>();
         if (controller != null) controller.enabled = false;
+
+        StartCoroutine(RestartLevelRoutine());
+    }
+
+    private IEnumerator RestartLevelRoutine()
+    {
+        yield return new WaitForSeconds(1.5f);
+
+        Scene activeScene = SceneManager.GetActiveScene();
+        SceneManager.LoadScene(activeScene.name);
     }
 }
