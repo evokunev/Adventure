@@ -6,8 +6,8 @@ public class LevelManager : MonoBehaviour
 {
     [SerializeField] private Generation _generation;
     //Параметры комнаты
-    [SerializeField] private int _roomWidth = 30;
-    [SerializeField] private int _roomHeight = 30;
+    public int _roomWidth;
+    public int _roomHeight;
     //Сам игрок, его позиция стартовая
     [SerializeField] private Transform _playerStart;
     [SerializeField] private Player _player;
@@ -17,10 +17,11 @@ public class LevelManager : MonoBehaviour
     //Враги, их позиции стартовые(рандомные), их параметры
     [SerializeField] private Enemy[] _enemies;
     //Условие открытия двери, её позиция, её параметры
+    [SerializeField] private DoorTrigger _doorTrigger;
 
 
-    private List<GameObject> _aliveEnemy = new List<GameObject>();
-    int _enemyCount = 3;
+    public List<GameObject> _aliveEnemy = new List<GameObject>();
+    public int _enemyCount = 3;
     private int _indexRoom;
     private Collider2D _doorCollider;
 
@@ -43,9 +44,17 @@ public class LevelManager : MonoBehaviour
 
         ClearEnemies(); // Удаляем всех врагов из предыдущей комнаты
 
-        _generation.GenerationRoom(_roomWidth, _roomHeight);
+        _roomWidth = Random.Range(10, 42);
+        _roomHeight = Random.Range(10, 42);
 
-        if(_player!= null && _playerStart != null)
+        _generation.GenerationRoom(_roomWidth, _roomHeight);
+        
+        if (_doorTrigger != null)
+        {
+            _doorTrigger.SpawnClosedDoors(_roomWidth, _roomHeight);
+        }
+
+        if (_player!= null && _playerStart != null)
         {
             _player.transform.position = _playerStart.position; // Перемещаем игрока в стартовую позицию
         }
@@ -82,7 +91,6 @@ public class LevelManager : MonoBehaviour
                 GameObject enemyInstance = Instantiate(randomPrefabEnemy.gameObject, spawnPos, Quaternion.identity);
                 _aliveEnemy.Add(enemyInstance);
                 spawned++;
-                Debug.Log($"Враг заспавнен на позиции {spawnPos}");
             }
         }
     }
@@ -96,7 +104,7 @@ public class LevelManager : MonoBehaviour
         if(_aliveEnemy.Count == 0)
         {
             _doorCollider.enabled = true; // Разблокируем дверь, когда все враги убиты
-            Debug.Log("Door is now open!");
+            _doorTrigger.OpenDoors(); // Открываем дверь
         }
     }
 

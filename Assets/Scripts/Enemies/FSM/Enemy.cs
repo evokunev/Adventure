@@ -50,7 +50,6 @@ public class Enemy : MonoBehaviour
         if (_pathfinder == null)
             _pathfinder = Object.FindFirstObjectByType<Pathander>();
         _stateMachine.Initialized(idleState);
-        Debug.Log("Enemy FSM initialized with IdleState");
         _currentHealth = _enemyParam.currentHealth;
     }
 
@@ -118,7 +117,6 @@ public class Enemy : MonoBehaviour
     public void TakeDamage(int damage)
     {
         _currentHealth -= damage;
-        Debug.Log($"Enemy took {damage} damage, current health: {_currentHealth}");
         if (_currentHealth <= 0)
         {
             Die();

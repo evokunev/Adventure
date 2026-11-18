@@ -25,7 +25,6 @@ public class PlayerAttack : MonoBehaviour
         {
             _animator.SetTrigger("Attack");
             Collider2D[] hitEnemyes = Physics2D.OverlapCircleAll(transform.position, attackRadius, _enemyLayer);
-            Debug.Log("Player Attack");
             if (hitEnemyes.Length > 0)
             {
                 Attack(hitEnemyes);

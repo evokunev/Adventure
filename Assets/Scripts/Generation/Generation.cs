@@ -12,6 +12,13 @@ public struct WallCruck
 
 public class Generation : MonoBehaviour
 {
+    [SerializeField] private GameObject[] BigObstacles; // фонтан и телепорт
+    [SerializeField] private GameObject[] SmallObstacles; // Колонны и тд
+    private int _minObstacleCountSmall = 3;
+    private int _maxObstacleCountSmall = 6;
+
+
+
     [SerializeField] private Tilemap _wallTileMap;
     [SerializeField] private Tilemap _floorTileMap;
 
@@ -46,6 +53,7 @@ public class Generation : MonoBehaviour
             _wallTileMap.ClearAllTiles();
             _capWallTile.ClearAllTiles();
         }
+        SpawnObstacles(width, height);
         Physics2D.SyncTransforms();
 
         for (int x = 1; x < width - 1; x++)
@@ -95,4 +103,12 @@ public class Generation : MonoBehaviour
             _capWallTile.SetTile(new Vector3Int(x, 0, 0), _capTile);
         }
     }    
+
+    private void SpawnObstacles(int width, int height)
+    {
+        
+
+
+
+    }
 }

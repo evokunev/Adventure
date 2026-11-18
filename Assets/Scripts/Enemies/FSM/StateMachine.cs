@@ -12,10 +12,8 @@ public class StateMachine
 
     public void ChangeState(IState newState)
     {
-        Debug.Log($"{CurrentState}");
         CurrentState?.Exit();
         CurrentState = newState;
-        Debug.Log($"{CurrentState}");
         CurrentState.Enter();
     }
 

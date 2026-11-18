@@ -1,0 +1,1703 @@
+fileFormatVersion: 2
+guid: 983ccff75ef92114fbb0881498b39d79
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3676692986386483510
+    second: Temple_Exterior_Environment_0
+  - first:
+      213: -8487189276648589624
+    second: Temple_Exterior_Environment_1
+  - first:
+      213: -6645999823467853634
+    second: Temple_Exterior_Environment_2
+  - first:
+      213: 2126168427769929340
+    second: Temple_Exterior_Environment_3
+  - first:
+      213: 4687520307205793116
+    second: Temple_Exterior_Environment_4
+  - first:
+      213: 454072587060190624
+    second: Temple_Exterior_Environment_5
+  - first:
+      213: 8495484322036013123
+    second: Temple_Exterior_Environment_6
+  - first:
+      213: -672198330557342675
+    second: Temple_Exterior_Environment_7
+  - first:
+      213: -2351105217589666268
+    second: Temple_Exterior_Environment_8
+  - first:
+      213: -3185588639194120753
+    second: Temple_Exterior_Environment_9
+  - first:
+      213: -910191250497888066
+    second: Temple_Exterior_Environment_10
+  - first:
+      213: 4302135549626680434
+    second: Temple_Exterior_Environment_11
+  - first:
+      213: -5164857928457441921
+    second: Temple_Exterior_Environment_12
+  - first:
+      213: -2041710624530068585
+    second: Temple_Exterior_Environment_13
+  - first:
+      213: 2573405845633448432
+    second: Temple_Exterior_Environment_14
+  - first:
+      213: -2444402626006257155
+    second: Temple_Exterior_Environment_15
+  - first:
+      213: -1877632991344483615
+    second: Temple_Exterior_Environment_16
+  - first:
+      213: 7458974634925111677
+    second: Temple_Exterior_Environment_17
+  - first:
+      213: -6074444301586621857
+    second: Temple_Exterior_Environment_18
+  - first:
+      213: -3205489788263653778
+    second: Temple_Exterior_Environment_19
+  - first:
+      213: 3586814506388263087
+    second: Temple_Exterior_Environment_20
+  - first:
+      213: 9061469200082123537
+    second: Temple_Exterior_Environment_21
+  - first:
+      213: -8308796376842474215
+    second: Temple_Exterior_Environment_22
+  - first:
+      213: 7499156248545544741
+    second: Temple_Exterior_Environment_23
+  - first:
+      213: -6153891551178903574
+    second: Temple_Exterior_Environment_24
+  - first:
+      213: -7549689829994862500
+    second: Temple_Exterior_Environment_25
+  - first:
+      213: 1820983314542357966
+    second: Temple_Exterior_Environment_26
+  - first:
+      213: -679182664774192475
+    second: Temple_Exterior_Environment_27
+  - first:
+      213: 48224162796514527
+    second: Temple_Exterior_Environment_28
+  - first:
+      213: -485779401001891155
+    second: Temple_Exterior_Environment_29
+  - first:
+      213: -3045967401209697190
+    second: Temple_Exterior_Environment_30
+  - first:
+      213: -8846485040189609063
+    second: Temple_Exterior_Environment_31
+  - first:
+      213: 4809543168173199490
+    second: Temple_Exterior_Environment_32
+  - first:
+      213: 466772709105020683
+    second: Temple_Exterior_Environment_33
+  - first:
+      213: -8040121408337612383
+    second: Temple_Exterior_Environment_34
+  - first:
+      213: -329106042547109455
+    second: Temple_Exterior_Environment_35
+  - first:
+      213: -539537558045325048
+    second: Temple_Exterior_Environment_36
+  - first:
+      213: -4438285797423185200
+    second: Temple_Exterior_Environment_37
+  - first:
+      213: -2545419389655944188
+    second: Temple_Exterior_Environment_38
+  - first:
+      213: -2848769702686535185
+    second: Temple_Exterior_Environment_39
+  - first:
+      213: -7991566949982310424
+    second: Temple_Exterior_Environment_40
+  - first:
+      213: 5538896194828376278
+    second: Temple_Exterior_Environment_41
+  - first:
+      213: 4625510941417708748
+    second: Temple_Exterior_Environment_42
+  - first:
+      213: -2571179495019164292
+    second: Temple_Exterior_Environment_43
+  - first:
+      213: -4537092111481240803
+    second: Temple_Exterior_Environment_44
+  - first:
+      213: -3191130219170191914
+    second: Temple_Exterior_Environment_45
+  - first:
+      213: 3441564858723573107
+    second: Temple_Exterior_Environment_46
+  - first:
+      213: -2395397332724563966
+    second: Temple_Exterior_Environment_47
+  - first:
+      213: -1632165136733823923
+    second: Temple_Exterior_Environment_48
+  - first:
+      213: -580712217960937409
+    second: Temple_Exterior_Environment_49
+  - first:
+      213: 8417400955632902395
+    second: Temple_Exterior_Environment_50
+  - first:
+      213: 8840355057495608136
+    second: Temple_Exterior_Environment_51
+  - first:
+      213: 3821573936115694782
+    second: Temple_Exterior_Environment_52
+  - first:
+      213: -8311141608763550545
+    second: Temple_Exterior_Environment_53
+  - first:
+      213: 972725706475150045
+    second: Temple_Exterior_Environment_54
+  - first:
+      213: 6458156411650037004
+    second: Temple_Exterior_Environment_55
+  - first:
+      213: 7737886898735467740
+    second: Temple_Exterior_Environment_56
+  - first:
+      213: -3272235088598832873
+    second: Temple_Exterior_Environment_57
+  - first:
+      213: 3103096927597860233
+    second: Temple_Exterior_Environment_58
+  - first:
+      213: 6685474096082706835
+    second: Temple_Exterior_Environment_59
+  - first:
+      213: 7323859631736516372
+    second: Temple_Exterior_Environment_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 193
+        width: 23
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000002, y: 0.09}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6398cb98acc360330800000000000000
+      internalID: 3676692986386483510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 193
+        width: 23
+        height: 47
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c63bd7e152773a80800000000000000
+      internalID: -8487189276648589624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_2
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 193
+        width: 23
+        height: 45
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb8c3e06f5aa4c3a0800000000000000
+      internalID: -6645999823467853634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_3
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 193
+        width: 23
+        height: 47
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e90ed8beaa18d10800000000000000
+      internalID: 2126168427769929340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_4
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 164
+        width: 58
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c556e6442ea6d0140800000000000000
+      internalID: 4687520307205793116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_5
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 164
+        width: 58
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5, y: 0.099}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad17f5bc903d4600800000000000000
+      internalID: 454072587060190624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_6
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 223
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3485bd9daf506e570800000000000000
+      internalID: 8495484322036013123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_7
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 228
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2cd4880e2fdba6f0800000000000000
+      internalID: -672198330557342675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_8
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 228
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e1004e2423f5fd0800000000000000
+      internalID: -2351105217589666268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_9
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 229
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd7058b2048ac3d0800000000000000
+      internalID: -3185588639194120753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_10
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 191
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb0a76c41e95e53f0800000000000000
+      internalID: -910191250497888066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_11
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 196
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274041b1d7144bb30800000000000000
+      internalID: 4302135549626680434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_12
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 196
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d2fe2241db258b0800000000000000
+      internalID: -5164857928457441921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_13
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 145
+        width: 25
+        height: 45
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b8eb221036aa3e0800000000000000
+      internalID: -2041710624530068585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_14
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 145
+        width: 25
+        height: 37
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f935eb6bf296b320800000000000000
+      internalID: 2573405845633448432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_15
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 145
+        width: 25
+        height: 37
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df17ddc33ccb31ed0800000000000000
+      internalID: -2444402626006257155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_16
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 145
+        width: 25
+        height: 37
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2ab541ebe41f5e0800000000000000
+      internalID: -1877632991344483615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_17
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 177
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d793c5f39e9938760800000000000000
+      internalID: 7458974634925111677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_18
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 159
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a980c671d33bba0800000000000000
+      internalID: -6074444301586621857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_19
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 176
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e176f5500d383d0800000000000000
+      internalID: -3205489788263653778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_20
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 164
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa09d703acce6c130800000000000000
+      internalID: 3586814506388263087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_21
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 160
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11bb90e4a3ec0cd70800000000000000
+      internalID: 9061469200082123537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_22
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 162
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d604797b931bc80800000000000000
+      internalID: -8308796376842474215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 127
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52a45b530ea521860800000000000000
+      internalID: 7499156248545544741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_24
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 127
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef24b92d3cf89aa0800000000000000
+      internalID: -6153891551178903574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_25
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 111
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58e6ce791d1a3790800000000000000
+      internalID: -7549689829994862500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_26
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 127
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecde5353dae654910800000000000000
+      internalID: 1820983314542357966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_27
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 111
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2f78007fe0396f0800000000000000
+      internalID: -679182664774192475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_28
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 111
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdca31dde935ba000800000000000000
+      internalID: 48224162796514527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_29
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 111
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa8414653a2249f0800000000000000
+      internalID: -485779401001891155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_30
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 111
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ce97d69cc8ab5d0800000000000000
+      internalID: -3045967401209697190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_31
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 5
+        width: 114
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99be0b40ab8fa3580800000000000000
+      internalID: -8846485040189609063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_32
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 7
+        width: 134
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280ded6870eeeb240800000000000000
+      internalID: 4809543168173199490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 111
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f2d0d4e4f4a7600800000000000000
+      internalID: 466772709105020683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 98
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1f5017d20cb6090800000000000000
+      internalID: -8040121408337612383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_35
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 95
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b18b884cc7ce6bf0800000000000000
+      internalID: -329106042547109455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_36
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 95
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8090ab5137d2388f0800000000000000
+      internalID: -539537558045325048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_37
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 79
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d20ee0159a0862c0800000000000000
+      internalID: -4438285797423185200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_38
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 79
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4047a232d8adcacd0800000000000000
+      internalID: -2545419389655944188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_39
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 79
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe159708c032778d0800000000000000
+      internalID: -2848769702686535185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 79
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef6d8b3330481190800000000000000
+      internalID: -7991566949982310424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 63
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d8128c2ebc1edc40800000000000000
+      internalID: 5538896194828376278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_42
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 79
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc92e7b1bd113040800000000000000
+      internalID: 4625510941417708748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_43
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 63
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d4d993fd5515cd0800000000000000
+      internalID: -2571179495019164292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_44
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 79
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d130fed53c20901c0800000000000000
+      internalID: -4537092111481240803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_45
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 63
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5a85619f3d6b3d0800000000000000
+      internalID: -3191130219170191914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_46
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 47
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d9fab3105e2cf20800000000000000
+      internalID: 3441564858723573107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_47
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 47
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200c80731d6d1ced0800000000000000
+      internalID: -2395397332724563966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_48
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 47
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c143aa4726959e0800000000000000
+      internalID: -1632165136733823923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 47
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3885b38055e0f7f0800000000000000
+      internalID: -580712217960937409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 31
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf06884629d90d470800000000000000
+      internalID: 8417400955632902395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_51
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 47
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b8a5a26104faa70800000000000000
+      internalID: 8840355057495608136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_52
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 31
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc31115f35f80530800000000000000
+      internalID: 3821573936115694782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_53
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 47
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa41eabbdb4e8ac80800000000000000
+      internalID: -8311141608763550545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_54
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 31
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dda975650e0df7d00800000000000000
+      internalID: 972725706475150045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_55
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 23
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05df442a0bff9950800000000000000
+      internalID: 6458156411650037004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_56
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 15
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdcc647232f726b60800000000000000
+      internalID: 7737886898735467740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_57
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7196f72268fa692d0800000000000000
+      internalID: -3272235088598832873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_58
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 15
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9859319f63a601b20800000000000000
+      internalID: 3103096927597860233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_59
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 15
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391e51ce44397cc50800000000000000
+      internalID: 6685474096082706835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Temple_Exterior_Environment_60
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 15
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41f6a76188393a560800000000000000
+      internalID: 7323859631736516372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 230c88e5a8d3cde4ea69184d69c44ff6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Temple_Exterior_Environment_0: 3676692986386483510
+      Temple_Exterior_Environment_1: -8487189276648589624
+      Temple_Exterior_Environment_10: -910191250497888066
+      Temple_Exterior_Environment_11: 4302135549626680434
+      Temple_Exterior_Environment_12: -5164857928457441921
+      Temple_Exterior_Environment_13: -2041710624530068585
+      Temple_Exterior_Environment_14: 2573405845633448432
+      Temple_Exterior_Environment_15: -2444402626006257155
+      Temple_Exterior_Environment_16: -1877632991344483615
+      Temple_Exterior_Environment_17: 7458974634925111677
+      Temple_Exterior_Environment_18: -6074444301586621857
+      Temple_Exterior_Environment_19: -3205489788263653778
+      Temple_Exterior_Environment_2: -6645999823467853634
+      Temple_Exterior_Environment_20: 3586814506388263087
+      Temple_Exterior_Environment_21: 9061469200082123537
+      Temple_Exterior_Environment_22: -8308796376842474215
+      Temple_Exterior_Environment_23: 7499156248545544741
+      Temple_Exterior_Environment_24: -6153891551178903574
+      Temple_Exterior_Environment_25: -7549689829994862500
+      Temple_Exterior_Environment_26: 1820983314542357966
+      Temple_Exterior_Environment_27: -679182664774192475
+      Temple_Exterior_Environment_28: 48224162796514527
+      Temple_Exterior_Environment_29: -485779401001891155
+      Temple_Exterior_Environment_3: 2126168427769929340
+      Temple_Exterior_Environment_30: -3045967401209697190
+      Temple_Exterior_Environment_31: -8846485040189609063
+      Temple_Exterior_Environment_32: 4809543168173199490
+      Temple_Exterior_Environment_33: 466772709105020683
+      Temple_Exterior_Environment_34: -8040121408337612383
+      Temple_Exterior_Environment_35: -329106042547109455
+      Temple_Exterior_Environment_36: -539537558045325048
+      Temple_Exterior_Environment_37: -4438285797423185200
+      Temple_Exterior_Environment_38: -2545419389655944188
+      Temple_Exterior_Environment_39: -2848769702686535185
+      Temple_Exterior_Environment_4: 4687520307205793116
+      Temple_Exterior_Environment_40: -7991566949982310424
+      Temple_Exterior_Environment_41: 5538896194828376278
+      Temple_Exterior_Environment_42: 4625510941417708748
+      Temple_Exterior_Environment_43: -2571179495019164292
+      Temple_Exterior_Environment_44: -4537092111481240803
+      Temple_Exterior_Environment_45: -3191130219170191914
+      Temple_Exterior_Environment_46: 3441564858723573107
+      Temple_Exterior_Environment_47: -2395397332724563966
+      Temple_Exterior_Environment_48: -1632165136733823923
+      Temple_Exterior_Environment_49: -580712217960937409
+      Temple_Exterior_Environment_5: 454072587060190624
+      Temple_Exterior_Environment_50: 8417400955632902395
+      Temple_Exterior_Environment_51: 8840355057495608136
+      Temple_Exterior_Environment_52: 3821573936115694782
+      Temple_Exterior_Environment_53: -8311141608763550545
+      Temple_Exterior_Environment_54: 972725706475150045
+      Temple_Exterior_Environment_55: 6458156411650037004
+      Temple_Exterior_Environment_56: 7737886898735467740
+      Temple_Exterior_Environment_57: -3272235088598832873
+      Temple_Exterior_Environment_58: 3103096927597860233
+      Temple_Exterior_Environment_59: 6685474096082706835
+      Temple_Exterior_Environment_6: 8495484322036013123
+      Temple_Exterior_Environment_60: 7323859631736516372
+      Temple_Exterior_Environment_7: -672198330557342675
+      Temple_Exterior_Environment_8: -2351105217589666268
+      Temple_Exterior_Environment_9: -3185588639194120753
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
