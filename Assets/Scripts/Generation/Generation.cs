@@ -12,11 +12,22 @@ public struct WallCruck
 
 public class Generation : MonoBehaviour
 {
+    // lava
+    [SerializeField] private TileBase _lavaRight;
+    [SerializeField] private TileBase _lavaLeft;
+    [SerializeField] private TileBase _lavaBottom;
+    [SerializeField] private TileBase _lavaCurveToTheRight;
+    [SerializeField] private TileBase _lavaCurveToTheLeft;
+    [SerializeField] private TileBase _lavaFill;
+    [SerializeField] private Tilemap _lavaTileMap;
+
+
+    [SerializeField] private TileBase _chasmTile;
+    [SerializeField] private Tilemap _chasmTileMap; // пропасть
     [SerializeField] private GameObject[] BigObstacles; // фонтан и телепорт
     [SerializeField] private GameObject[] SmallObstacles; // Колонны и тд
     private int _minObstacleCountSmall = 3;
     private int _maxObstacleCountSmall = 6;
-
 
 
     [SerializeField] private Tilemap _wallTileMap;
@@ -34,14 +45,15 @@ public class Generation : MonoBehaviour
 
     [SerializeField] private WallCruck[] _wallCruck;
     bool IsCruck;
-    private float _crackChance = 0.15f;
+    private float _crackChance = 1.0f;
 
     public void GenerationRoom(int width, int height)
     {
+        Tilemap[] allTilemaps = null;
 
         if (_floorTileMap != null && _floorTileMap.transform.parent != null)
         {
-            Tilemap[] allTilemaps = _floorTileMap.transform.parent.GetComponentsInChildren<Tilemap>();
+            allTilemaps = _floorTileMap.transform.parent.GetComponentsInChildren<Tilemap>();
             foreach (Tilemap tm in allTilemaps)
             {
                 tm.ClearAllTiles();
@@ -53,56 +65,228 @@ public class Generation : MonoBehaviour
             _wallTileMap.ClearAllTiles();
             _capWallTile.ClearAllTiles();
         }
+        
+
+        IsCruck = Random.Range(0f, 1f) < _crackChance; // Шанс того что на карте будет не спрлошной пол а с пропастями
+        int maxCruckCount = Mathf.Min(width, height) / 5; // Максимальное количество пропастей на карте
+
+        DrawArena(width, height);
+  
+        //GenerateChasmLayout(width, height);
         SpawnObstacles(width, height);
-        Physics2D.SyncTransforms();
 
-        for (int x = 1; x < width - 1; x++)
+        if (_chasmTileMap != null)
         {
+            var tilemapCol = _chasmTileMap.GetComponent<TilemapCollider2D>();
+            if (tilemapCol != null) tilemapCol.ProcessTilemapChanges();
 
-            for (int y = 1; y < height - 3; y++)
+            var compositeCol = _chasmTileMap.GetComponent<CompositeCollider2D>();
+            if (compositeCol != null) compositeCol.GenerateGeometry();
+        }
+
+        if (allTilemaps != null)
+        {
+            foreach (Tilemap tm in allTilemaps)
             {
-                _floorTileMap.SetTile(new Vector3Int(x, y, 0), _floorTile);
-            }
+                if (tm.TryGetComponent(out TilemapCollider2D tmCol))
+                    tmCol.ProcessTilemapChanges();
 
-            IsCruck = Random.Range(0f, 1f) < _crackChance && _wallCruck.Length > 0; // Смотрим будет ли трещина или нет
-            
-            if (IsCruck)
-            {
-                int randomIndex = Random.Range(0, _wallCruck.Length);
-                _capWallTile.SetTile(new Vector3Int(x, height - 1, 0), _wallCruck[randomIndex]._capTile);
-                
-                _wallTileMap.SetTile(new Vector3Int(x, height - 2, 0), _wallCruck[randomIndex]._upperTile);
-
-                _wallTileMap.SetTile(new Vector3Int(x, height - 3, 0), _wallCruck[randomIndex]._lowerTile);
-            }
-            else
-            {
-                _capWallTile.SetTile(new Vector3Int(x, height - 1, 0), _capTile);
-
-                if (_upperWallTile != null && _upperWallTile.Length > 0)
-                {
-                    int randomIndex = Random.Range(0, _upperWallTile.Length);
-                    _wallTileMap.SetTile(new Vector3Int(x, height - 2, 0), _upperWallTile[randomIndex]);
-                }
-
-                if (_lowerWallTile != null && _lowerWallTile.Length > 0)
-                {
-                    int randomIndex = Random.Range(0, _lowerWallTile.Length);
-                    _wallTileMap.SetTile(new Vector3Int(x, height - 3, 0), _lowerWallTile[randomIndex]);
-                }
+                if (tm.TryGetComponent(out CompositeCollider2D compCol))
+                    compCol.GenerateGeometry();
             }
         }
+
+        Physics2D.SyncTransforms();
+    }
+
+    private void DrawArena(int width, int height)
+    {
+        int top = height - 4; // верхняя граница
+       
+
+        const int maxInset = 5;
+
+        int leftLimit = maxInset;
+        int rightLimit = width - 1 - maxInset;
+
+        int left = Random.Range(1, leftLimit + 1);
+        int right = Random.Range(rightLimit, width - 1);
+
+        // 1. ставим пол по горизонтальым линиям
+        for (int y = 1; y <= top; y++)
+        {
+            if (y > 1)
+            {
+                left = Mathf.Clamp(left + Random.Range(-1, 2), 1, leftLimit); // это координаты первой и последней клетки пола в ряду.
+                right = Mathf.Clamp(right + Random.Range(-1, 2), rightLimit, width - 2);
+            }
+
+            for (int x = left; x <= right; x++)
+            {
+                var cell = new Vector3Int(x, y, 0);
+                _floorTileMap.SetTile(cell, _floorTile);
+            }
+        }
+
         for (int y = 0; y < height; y++)
         {
-            _capWallTile.SetTile(new Vector3Int(0, y, 0), _capTile);             // Левая стена
-            _capWallTile.SetTile(new Vector3Int(width - 1, y, 0), _capTile);     // Правая стена
+            for (int x = 0; x < width; x++)
+            {
+                var cell = new Vector3Int(x, y, 0);
+                if (_floorTileMap.HasTile(cell) || _wallTileMap.HasTile(cell) || _capWallTile.HasTile(cell))
+                    continue;
+
+                bool floorLeft = _floorTileMap.HasTile(cell + Vector3Int.left);
+                bool floorRight = _floorTileMap.HasTile(cell + Vector3Int.right);
+                bool floorUp = _floorTileMap.HasTile(cell + Vector3Int.up);
+                bool floorDown = _floorTileMap.HasTile(cell + Vector3Int.down);
+
+                TileBase tile = _lavaFill;
+
+                if (floorLeft)
+                {
+                    tile = _lavaRight;
+                }
+                else if (floorRight)
+                {
+                    tile = _lavaLeft;
+                }
+                else if (floorUp)
+                {
+                    tile = _lavaBottom;
+                }
+                else if (!floorDown)
+                {
+                    if (_floorTileMap.HasTile(cell + Vector3Int.up + Vector3Int.right) ||
+                        _floorTileMap.HasTile(cell + Vector3Int.down + Vector3Int.right))
+                    {
+                        tile = _lavaCurveToTheLeft;
+                    }
+                    else if (_floorTileMap.HasTile(cell + Vector3Int.up + Vector3Int.left) ||
+                             _floorTileMap.HasTile(cell + Vector3Int.down + Vector3Int.left))
+                    {
+                        tile = _lavaCurveToTheRight;
+                    }
+                }
+
+                _lavaTileMap.SetTile(cell, tile);
+            }
         }
 
-        for (int x = 0; x < width; x++)
+        for (int x = 0; x < width - 1; x++)
         {
-            _capWallTile.SetTile(new Vector3Int(x, 0, 0), _capTile);
+            var FloorCell = new Vector3Int(x, top, 0);
+            if (!_floorTileMap.HasTile(FloorCell)) continue;
+
+            var Lower = new Vector3Int(x, top + 1, 0);
+            var Upper = new Vector3Int(x, top + 2, 0);
+            var Cap = new Vector3Int(x, top + 3, 0);
+
+            if (_lowerWallTile != null && _lowerWallTile.Length > 0)
+            {
+                int randomIndex = Random.Range(0, _lowerWallTile.Length);
+                _wallTileMap.SetTile(Lower, _lowerWallTile[randomIndex]);
+            }
+
+            if(_upperWallTile != null && _upperWallTile.Length > 0)
+            {
+                int randomIndex = Random.Range(0, _upperWallTile.Length);
+                _wallTileMap.SetTile(Upper, _upperWallTile[randomIndex]);
+            }
+
+            _capWallTile.SetTile(Cap, _capTile);
         }
-    }    
+    }
+
+
+    private void GenerateChasmLayout(int width, int height)
+    {
+        int playableWidth = width - 2; // Учитываем границы
+        int playableHeight = height - 4; // Учитываем границы
+
+        int layoutType = Random.Range(0, 3); // 5 различных типов планировок
+
+        switch (layoutType)
+        {
+            case 0:
+                // Крест
+                int cutX = Random.Range(10, 15);
+                int cutY = Random.Range(5, 10);
+                FloorCut(1,1,cutX,cutY);
+                FloorCut(1, playableHeight - cutY, cutX, cutY);
+                FloorCut(playableWidth - cutX, 1, cutX, cutY);
+                FloorCut(playableWidth - cutX, playableHeight - cutY, cutX, cutY);
+                break;
+
+                
+            case 1:
+                // Г-образная форма
+                if (Random.value < 0.5f)
+                {
+                    // Вариант 1: Горизонтальная часть внизу, вертикальная часть слева
+                    int cutX1 = Random.Range(3, playableWidth / 2);
+                    int cutY1 = Random.Range(3, playableHeight / 2);
+                    FloorCut(1, 1, cutX1, cutY1); // Горизонтальная часть
+                    FloorCut(1, cutY1 + 1, cutX1, playableHeight - cutY1 - 2); // Вертикальная часть
+                }
+                else
+                {
+                    // Вариант 2: Горизонтальная часть вверху, вертикальная часть справа
+                    int cutX2 = Random.Range(playableWidth / 2, playableWidth - 3);
+                    int cutY2 = Random.Range(playableHeight / 2, playableHeight - 3);
+                    FloorCut(cutX2 + 1, cutY2 + 1, playableWidth - cutX2 - 2, playableHeight - cutY2 - 2); // Горизонтальная часть
+                    FloorCut(cutX2 + 1, 1, playableWidth - cutX2 - 2, cutY2); // Вертикальная часть
+                }
+                break;
+
+            case 2:
+                // Кольцо
+                float radius = Mathf.Min(playableWidth, playableHeight) * 0.3f;
+
+                FloorCircleCut(
+                    (playableWidth - 1) / 2f,
+                    (playableHeight - 1) / 2f,
+                    radius
+                );
+
+                break;
+                
+        }
+    }
+
+
+
+    private void FloorCircleCut(float centerX, float centerY, float radius)
+    {
+        int minX = Mathf.Max(1, Mathf.FloorToInt(centerX - radius));
+        int maxX = Mathf.Min(_floorTileMap.size.x - 2, Mathf.CeilToInt(centerX + radius));
+        int minY = Mathf.Max(1, Mathf.FloorToInt(centerY - radius));
+        int maxY = Mathf.Min(_floorTileMap.size.y - 4, Mathf.CeilToInt(centerY + radius));
+        for (int x = minX; x <= maxX; x++)
+        {
+            for (int y = minY; y <= maxY; y++)
+            {
+                float distance = Vector2.Distance(new Vector2(x, y), new Vector2(centerX, centerY));
+                if (distance < radius)
+                {
+                    _floorTileMap.SetTile(new Vector3Int(x, y, 0), null); // Убираем плитку пола, создавая пропасть
+                    _chasmTileMap.SetTile(new Vector3Int(x, y, 0), _chasmTile); // ставим плитку пропасти(заглушка)
+                }
+            }
+        }
+    }
+
+    private void FloorCut(int StartX, int StartY, int width, int height)
+    {
+        for (int x = StartX; x < StartX + width; x++)
+        {
+            for (int y = StartY; y < StartY + height; y++)
+            {
+                _floorTileMap.SetTile(new Vector3Int(x, y, 0), null);
+                _chasmTileMap.SetTile(new Vector3Int(x, y, 0), _chasmTile); // ставим плитку пропасти(заглушка)
+            }
+        }
+    }
 
     private void SpawnObstacles(int width, int height)
     {

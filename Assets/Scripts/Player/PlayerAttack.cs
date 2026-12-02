@@ -7,7 +7,6 @@ public class PlayerAttack : MonoBehaviour
 {
     [SerializeField] private PlayerParam _playerParam;
     [SerializeField] private float attackRadius = 1f;
-    private Enemy _enemy;
     private Animator _animator;
     private LayerMask _enemyLayer;
     public Player player;

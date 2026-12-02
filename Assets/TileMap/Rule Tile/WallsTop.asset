@@ -139,10 +139,11 @@ MonoBehaviour:
     m_ColliderType: 2
     m_RandomTransform: 2
     m_Scroll: {x: 0, y: 0}
-    m_Neighbors: 0100000001000000
+    m_Neighbors: 010000000100000002000000
     m_NeighborPositions:
     - {x: 0, y: 1, z: 0}
     - {x: 0, y: -1, z: 0}
+    - {x: -1, y: 0, z: 0}
     m_RuleTransform: 0
   - m_Id: 4
     m_Sprites:
@@ -155,10 +156,11 @@ MonoBehaviour:
     m_ColliderType: 2
     m_RandomTransform: 0
     m_Scroll: {x: 0, y: 0}
-    m_Neighbors: 0100000001000000
+    m_Neighbors: 010000000100000002000000
     m_NeighborPositions:
     - {x: 0, y: 1, z: 0}
     - {x: 0, y: -1, z: 0}
+    - {x: 1, y: 0, z: 0}
     m_RuleTransform: 0
   - m_Id: 8
     m_Sprites:

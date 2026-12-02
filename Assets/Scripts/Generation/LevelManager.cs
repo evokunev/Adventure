@@ -1,16 +1,22 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Tilemaps;
+using Unity.Cinemachine;
 
 public class LevelManager : MonoBehaviour
 {
     [SerializeField] private Generation _generation;
+    [SerializeField] private GameObject _hubLocation;
     //Параметры комнаты
     public int _roomWidth;
     public int _roomHeight;
     //Сам игрок, его позиция стартовая
     [SerializeField] private Transform _playerStart;
     [SerializeField] private Player _player;
+
+    // Camera
+    [SerializeField] private BoxCollider2D _arenaCameraBounds;
+    [SerializeField] private CinemachineConfiner2D _arenaConfiner;
 
     //Класс поиска пути, его параметры
     [SerializeField] private PathGrid _pathGrid;
@@ -44,19 +50,38 @@ public class LevelManager : MonoBehaviour
 
         ClearEnemies(); // Удаляем всех врагов из предыдущей комнаты
 
-        _roomWidth = Random.Range(10, 42);
-        _roomHeight = Random.Range(10, 42);
+        _roomWidth = Random.Range(34, 41);
+        _roomHeight = Random.Range(20, 25);
+
+        if (_hubLocation != null) _hubLocation.SetActive(false); // Деактивируем локацию хаба при генерации комнаты
 
         _generation.GenerationRoom(_roomWidth, _roomHeight);
-        
+
+        // Camera
+        var tilemap = _generation.FloorTileMap;
+        var boundsTransform = _arenaCameraBounds.transform;
+
+        Vector2 min = boundsTransform.InverseTransformPoint(
+            tilemap.CellToWorld(Vector3Int.zero));
+
+        Vector2 max = boundsTransform.InverseTransformPoint(
+            tilemap.CellToWorld(new Vector3Int(_roomWidth, _roomHeight, 0)));
+
+        _arenaCameraBounds.size = max - min;
+        _arenaCameraBounds.offset = (min + max) * 0.5f;
+
+        _arenaConfiner.enabled = true;
+        _arenaConfiner.InvalidateBoundingShapeCache();
         if (_doorTrigger != null)
         {
             _doorTrigger.SpawnClosedDoors(_roomWidth, _roomHeight);
         }
 
-        if (_player!= null && _playerStart != null)
+        if (_player != null)
         {
-            _player.transform.position = _playerStart.position; // Перемещаем игрока в стартовую позицию
+            var spawnCell = new Vector3Int(_roomWidth / 2, 3, 0);
+            _player.transform.position =
+                _generation.FloorTileMap.GetCellCenterWorld(spawnCell);
         }
 
         if (_pathGrid != null)
