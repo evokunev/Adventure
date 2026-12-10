@@ -65,7 +65,7 @@ public class LevelManager : MonoBehaviour
             tilemap.CellToWorld(Vector3Int.zero));
 
         Vector2 max = boundsTransform.InverseTransformPoint(
-            tilemap.CellToWorld(new Vector3Int(_roomWidth, _roomHeight, 0)));
+            tilemap.CellToWorld(new Vector3Int(_roomWidth, _roomHeight+1, 0)));
 
         _arenaCameraBounds.size = max - min;
         _arenaCameraBounds.offset = (min + max) * 0.5f;

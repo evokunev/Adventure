@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.Tilemaps;
 
@@ -39,6 +40,13 @@ public class Generation : MonoBehaviour
     [SerializeField] private TileBase _floorTile;
     [SerializeField] private TileBase _capTile;
 
+    // Мох
+    [SerializeField] private Tilemap _mossTileMap;
+    [SerializeField] private TileBase _mossTile;
+    [SerializeField] private TileBase _polTileWall;
+
+
+
     public Tilemap FloorTileMap => _floorTileMap;
 
 
@@ -67,7 +75,7 @@ public class Generation : MonoBehaviour
         }
         
 
-        IsCruck = Random.Range(0f, 1f) < _crackChance; // Шанс того что на карте будет не спрлошной пол а с пропастями
+        IsCruck = UnityEngine.Random.Range(0f, 1f) < _crackChance; // Шанс того что на карте будет не спрлошной пол а с пропастями
         int maxCruckCount = Mathf.Min(width, height) / 5; // Максимальное количество пропастей на карте
 
         DrawArena(width, height);
@@ -109,16 +117,16 @@ public class Generation : MonoBehaviour
         int leftLimit = maxInset;
         int rightLimit = width - 1 - maxInset;
 
-        int left = Random.Range(1, leftLimit + 1);
-        int right = Random.Range(rightLimit, width - 1);
+        int left = UnityEngine.Random.Range(1, leftLimit + 1);
+        int right = UnityEngine.Random.Range(rightLimit, width - 1);
 
-        // 1. ставим пол по горизонтальым линиям
+        // 1. ставим пол по горизонтальym линиям
         for (int y = 1; y <= top; y++)
         {
             if (y > 1)
             {
-                left = Mathf.Clamp(left + Random.Range(-1, 2), 1, leftLimit); // это координаты первой и последней клетки пола в ряду.
-                right = Mathf.Clamp(right + Random.Range(-1, 2), rightLimit, width - 2);
+                left = Mathf.Clamp(left + UnityEngine.Random.Range(-1, 2), 1, leftLimit); // это координаты первой и последней клетки пола в ряду.
+                right = Mathf.Clamp(right + UnityEngine.Random.Range(-1, 2), rightLimit, width - 2);
             }
 
             for (int x = left; x <= right; x++)
@@ -128,7 +136,7 @@ public class Generation : MonoBehaviour
             }
         }
 
-        for (int y = 0; y < height; y++)
+        for (int y = 0; y <= height; y++)
         {
             for (int x = 0; x < width; x++)
             {
@@ -178,24 +186,37 @@ public class Generation : MonoBehaviour
             var FloorCell = new Vector3Int(x, top, 0);
             if (!_floorTileMap.HasTile(FloorCell)) continue;
 
+            int leftDoor = width / 3;
+            int rightDoor = (width / 3) * 2;
+
+
+
+            var Cap = new Vector3Int(x, top + 4, 0);
+            _capWallTile.SetTile(Cap, _capTile);
+            if (Math.Abs(x - leftDoor) <= 1 || Math.Abs(x - rightDoor) <= 1)
+            {
+                _wallTileMap.SetTile(new Vector3Int(x, top + 3, 0), _polTileWall);
+                continue; 
+            }
             var Lower = new Vector3Int(x, top + 1, 0);
             var Upper = new Vector3Int(x, top + 2, 0);
-            var Cap = new Vector3Int(x, top + 3, 0);
+            var Upper2 = new Vector3Int(x, top + 3, 0);
 
             if (_lowerWallTile != null && _lowerWallTile.Length > 0)
             {
-                int randomIndex = Random.Range(0, _lowerWallTile.Length);
+                int randomIndex = UnityEngine.Random.Range(0, _lowerWallTile.Length);
                 _wallTileMap.SetTile(Lower, _lowerWallTile[randomIndex]);
             }
 
             if(_upperWallTile != null && _upperWallTile.Length > 0)
             {
-                int randomIndex = Random.Range(0, _upperWallTile.Length);
+                int randomIndex = UnityEngine.Random.Range(0, _upperWallTile.Length);
                 _wallTileMap.SetTile(Upper, _upperWallTile[randomIndex]);
+                _wallTileMap.SetTile(Upper2, _upperWallTile[randomIndex]);
             }
 
-            _capWallTile.SetTile(Cap, _capTile);
         }
+        DrawMoss(width, height);
     }
 
 
@@ -204,14 +225,14 @@ public class Generation : MonoBehaviour
         int playableWidth = width - 2; // Учитываем границы
         int playableHeight = height - 4; // Учитываем границы
 
-        int layoutType = Random.Range(0, 3); // 5 различных типов планировок
+        int layoutType = UnityEngine.Random.Range(0, 3); // 5 различных типов планировок
 
         switch (layoutType)
         {
             case 0:
                 // Крест
-                int cutX = Random.Range(10, 15);
-                int cutY = Random.Range(5, 10);
+                int cutX = UnityEngine.Random.Range(10, 15);
+                int cutY = UnityEngine.Random.Range(5, 10);
                 FloorCut(1,1,cutX,cutY);
                 FloorCut(1, playableHeight - cutY, cutX, cutY);
                 FloorCut(playableWidth - cutX, 1, cutX, cutY);
@@ -221,19 +242,19 @@ public class Generation : MonoBehaviour
                 
             case 1:
                 // Г-образная форма
-                if (Random.value < 0.5f)
+                if (UnityEngine.Random.value < 0.5f)
                 {
                     // Вариант 1: Горизонтальная часть внизу, вертикальная часть слева
-                    int cutX1 = Random.Range(3, playableWidth / 2);
-                    int cutY1 = Random.Range(3, playableHeight / 2);
+                    int cutX1 = UnityEngine.Random.Range(3, playableWidth / 2);
+                    int cutY1 = UnityEngine.Random.Range(3, playableHeight / 2);
                     FloorCut(1, 1, cutX1, cutY1); // Горизонтальная часть
                     FloorCut(1, cutY1 + 1, cutX1, playableHeight - cutY1 - 2); // Вертикальная часть
                 }
                 else
                 {
                     // Вариант 2: Горизонтальная часть вверху, вертикальная часть справа
-                    int cutX2 = Random.Range(playableWidth / 2, playableWidth - 3);
-                    int cutY2 = Random.Range(playableHeight / 2, playableHeight - 3);
+                    int cutX2 = UnityEngine.Random.Range(playableWidth / 2, playableWidth - 3);
+                    int cutY2 = UnityEngine.Random.Range(playableHeight / 2, playableHeight - 3);
                     FloorCut(cutX2 + 1, cutY2 + 1, playableWidth - cutX2 - 2, playableHeight - cutY2 - 2); // Горизонтальная часть
                     FloorCut(cutX2 + 1, 1, playableWidth - cutX2 - 2, cutY2); // Вертикальная часть
                 }
@@ -286,6 +307,32 @@ public class Generation : MonoBehaviour
                 _chasmTileMap.SetTile(new Vector3Int(x, y, 0), _chasmTile); // ставим плитку пропасти(заглушка)
             }
         }
+    }
+
+    private void DrawMoss(int width, int height) 
+    {
+        _mossTileMap.ClearAllTiles();
+
+        var roomSeed = new System.Random(UnityEngine.Random.Range(0, 10000));
+        int OffsetX = roomSeed.Next(0, 10000);
+        int OffsetY = roomSeed.Next(0, 10000);
+
+        for (int x = 0; x < width; x++)
+        {
+            for (int y = 0; y < height; y++)
+            {
+                var cell = new Vector3Int(x, y, 0);
+                if (_floorTileMap.HasTile(cell))
+                {
+                    float noiseValue = Mathf.PerlinNoise((x + OffsetX) * 0.18f, (y + OffsetY) * 0.18f);
+                    if (noiseValue > 0.65f)
+                    {
+                        _mossTileMap.SetTile(cell, _mossTile);
+                    }
+                }
+            }
+        }
+
     }
 
     private void SpawnObstacles(int width, int height)
