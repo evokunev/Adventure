@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Tilemaps;
 
@@ -45,10 +46,7 @@ public class Generation : MonoBehaviour
     [SerializeField] private TileBase _mossTile;
     [SerializeField] private TileBase _polTileWall;
 
-
-
     public Tilemap FloorTileMap => _floorTileMap;
-
 
 
     [SerializeField] private WallCruck[] _wallCruck;
@@ -334,12 +332,75 @@ public class Generation : MonoBehaviour
         }
 
     }
-
+    private readonly List<GameObject> _spawnedObstacles = new List<GameObject>();
     private void SpawnObstacles(int width, int height)
     {
-        
+        _spawnedObstacles.Clear();
 
+        List<Bounds> occupied = new List<Bounds>();
+        PlaceObstacles(BigObstacles, 1, width, height, occupied);
+        PlaceObstacles(SmallObstacles, UnityEngine.Random.Range(3, 6), width, height, occupied);
+    }
 
+    private void PlaceObstacles(GameObject[] Obstacles, int countObstacles, int width, int height, List<Bounds> occupied)
+    {
+        if (Obstacles == null || Obstacles.Length == 0) return;
 
+        int Successfulattempts = 0;
+
+        for (int attempt = 0; attempt < 30 && Successfulattempts < countObstacles; attempt++)
+        {
+            int x = UnityEngine.Random.Range(2, width-2);
+            int y = UnityEngine.Random.Range(6, height-6);
+            var cell = new Vector3Int(x,y,0);
+            
+            if (!_floorTileMap.HasTile(new Vector3Int(x, y, 0))) continue;
+
+            int index = UnityEngine.Random.Range(0, Obstacles.Length);
+            GameObject prefab = Obstacles[index];
+            if (prefab == null) continue;
+
+            Vector3 position = _floorTileMap.GetCellCenterWorld(cell);
+            GameObject instance = Instantiate(prefab, position, Quaternion.identity); // Копия обьекта
+            SpriteRenderer sprite = instance.GetComponent<SpriteRenderer>();
+
+            if (sprite != null)
+            {
+                Bounds area = sprite.bounds;
+                Collider2D collider = instance.GetComponent<Collider2D>();
+                if (collider != null)
+                {
+                    Physics2D.SyncTransforms();
+                    area.Encapsulate(collider.bounds);
+                }
+                if (FitsOnFloor(area, height) &&
+                !occupied.Exists(other => other.Intersects(area)))
+                {
+                    occupied.Add(area);
+                    _spawnedObstacles.Add(instance);
+                    Successfulattempts++;
+                    continue;
+                }
+            }
+
+            instance.SetActive(false);
+            Destroy(instance);
+        }
+    }
+
+    private bool FitsOnFloor(Bounds area, int height)
+    {
+        Vector3Int min = _floorTileMap.WorldToCell(area.min);
+        Vector3Int max = _floorTileMap.WorldToCell(area.max);
+
+        if (min.y < 5 || max.y > height - 6) { return false; }
+
+        for (int y = min.y; y < max.y; y++)
+            for (int x = min.x; x < max.x; x++)
+            {
+                if (!_floorTileMap.HasTile(new Vector3Int(x, y, 0)))
+                    return false;
+            }
+        return true;
     }
 }
