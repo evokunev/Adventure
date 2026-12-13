@@ -10,7 +10,7 @@
 ### Поиск пути A* и процедурная генерация арен
 | Отладка сетки `PathGrid` и маршрута A* (`OnDrawGizmos`) | Вариант процедурно сгенерированной арены |
 | :---: | :---: |
-| ![A* Pathfinding](https://github.com/user-attachments/assets/9b5bcf4e-e385-4462-b30a-c37020c2bb26) | ![Процедурная арена](https://github.com/user-attachments/assets/b80ea9d1-d2ea-436d-be82-6fc569f52584) |
+| ![A* Pathfinding](https://github.com/user-attachments/assets/867f6b27-0dab-483b-bc69-2caec6534b26) | ![Процедурная арена](https://github.com/user-attachments/assets/a1064d50-4f4b-4161-946a-598bd8f95d79) |
 | *Красные зоны — непроходимые пропасти, голубая линия — маршрут врага в обход препятствия.* | *Другая планировка пропастей, валидация спавна врагов и выход по лестнице.* |
 
 ## 🛠 Стек и технологии
